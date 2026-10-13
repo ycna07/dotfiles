@@ -1,0 +1,6 @@
+patch:
+  # 固定开启：编码区域显示读音
+  switches/@9/reset: 1
+
+  # 固定开启：注释区域显示读音
+  switches/@10/reset: 2

@@ -413,6 +413,11 @@ Description="键盘 - 葡萄牙语（巴西） - 葡萄牙语（巴西，IBM/联
 Language=pt
 Label="br (thinkpad)"
 
+[keyboard-br-thinkpad_nodeadkeys]
+Description="键盘 - 葡萄牙语（巴西） - 葡萄牙语（巴西，IBM/联想 ThinkPad，无死键）"
+Language=pt
+Label="br (thinkpad_nodeadkeys)"
+
 [keyboard-br-nativo-epo]
 Description="键盘 - 葡萄牙语（巴西） - 世界语（巴西，Nativo）"
 Language=eo
@@ -528,6 +533,11 @@ Description="键盘 - 波兰语 - 波兰语（Colemak-DH ISO）"
 Language=pl
 Label="pl (colemak_dh)"
 
+[keyboard-pl-colemak_dh_ortho]
+Description="键盘 - 波兰语 - 波兰语（Colemak-DH 正交）"
+Language=pl
+Label="pl (colemak_dh_ortho)"
+
 [keyboard-pl-sun_type6]
 Description="键盘 - 波兰语 - 波兰语（Sun Type 6/7）"
 Language=pl
@@ -542,6 +552,11 @@ Label="pl (glagolica)"
 Description="键盘 - 波兰语 - 波兰语（Lefty）"
 Language=pl
 Label="pl (lefty)"
+
+[keyboard-pl-slaviature]
+Description="键盘 - 波兰语 - 波兰语（斯拉夫语音标）"
+Language=pl
+Label="pl (slaviature)"
 
 [keyboard-trans]
 Description="键盘 - 国际音标"
@@ -1064,9 +1079,14 @@ Language=ar
 Label="ar (ara)"
 
 [keyboard-pk-snd]
-Description="键盘 - 乌尔都语（巴基斯坦） - 信德语"
+Description="键盘 - 乌尔都语（巴基斯坦） - Sindhi (M.B. Sindhi)"
 Language=sd
 Label="sd (snd)"
+
+[keyboard-pk-brahui]
+Description="键盘 - 乌尔都语（巴基斯坦） - 布拉灰语（巴基斯坦）"
+Language=brh
+Label="brh (brahui)"
 
 [keyboard-pk-urd-navees]
 Description="键盘 - 乌尔都语（巴基斯坦） - 乌尔都语（巴基斯坦，Navees）"
@@ -1478,6 +1498,11 @@ Description="键盘 - 缅甸语 - 缅甸语（Zawgyi）"
 Language=my
 Label="my-zwg (zawgyi)"
 
+[keyboard-mm-mara]
+Description="键盘 - 缅甸语 - 马拉语"
+Language=mrh
+Label="mrh (mara)"
+
 [keyboard-mm-mnw]
 Description="键盘 - 缅甸语 - 孟语"
 Language=mnw
@@ -1572,6 +1597,11 @@ Label="by (intl)"
 Description="键盘 - 白俄罗斯语 - 白俄罗斯语（语音助记）"
 Language=be
 Label="by (phonetic)"
+
+[keyboard-by-typographic]
+Description="键盘 - 白俄罗斯语 - 白俄罗斯语（排版）"
+Language=be
+Label="by (typographic)"
 
 [keyboard-by-ru]
 Description="键盘 - 白俄罗斯语 - 俄语（白俄罗斯）"
@@ -1817,6 +1847,16 @@ Label="hr (unicodeus)"
 Description="键盘 - 克罗地亚语 - 克罗地亚语（美国）"
 Language=hr
 Label="hr (us)"
+
+[keyboard-hr-glag]
+Description="键盘 - 克罗地亚语 - 克罗地亚语（格拉哥里字母）"
+Language=hr
+Label="hr (glag)"
+
+[keyboard-hr-glagyz]
+Description="键盘 - 克罗地亚语 - 克罗地亚语（格拉哥里字母，交换 Zemlja 和 Jeru）"
+Language=hr
+Label="hr (glagyz)"
 
 [keyboard-ma]
 Description="键盘 - 阿拉伯语（摩洛哥）"
@@ -3233,6 +3273,11 @@ Description="键盘 - 阿塞拜疆语 - 阿塞拜疆语（西里尔）"
 Language=az
 Label="az (cyrillic)"
 
+[keyboard-az-standard]
+Description="键盘 - 阿塞拜疆语 - 阿塞拜疆语（标准）"
+Language=az
+Label="az (standard)"
+
 [keyboard-kh]
 Description="键盘 - 高棉语（柬埔寨）"
 Language=km
@@ -3502,6 +3547,11 @@ Label="ml (mal_enhanced)"
 Description="键盘 - 印度语言 - 马拉雅拉姆语（Poorna，扩展 InScript）"
 Language=ml
 Label="ml (mal_poorna)"
+
+[keyboard-in-mara]
+Description="键盘 - 印度语言 - 马拉语"
+Language=mrh
+Label="mrh (mara)"
 
 [keyboard-in-mni]
 Description="键盘 - 印度语言 - 曼尼普尔语（梅泰）"
