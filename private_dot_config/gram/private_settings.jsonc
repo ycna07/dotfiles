@@ -7,6 +7,11 @@
 // custom settings, run `gram: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "window_decorations": "server",
+  "bottom_dock_layout": "contained",
+  "status_bar": {
+    "active_encoding_button": "non_utf8"
+  },
   "colorize_brackets": true,
   "indent_guides": {
     "active_line_width": 6,
@@ -18,7 +23,7 @@
     "allowed": false
   },
   "title_bar": {
-    "show": false,
+    "show": true,
     "show_menus": false,
   },
   "node": {
@@ -60,12 +65,12 @@
   "buffer_font_family": "Maple Mono",
   "vim_mode": true,
   "base_keymap": "Minimal",
-  "ui_font_size": 17.0,
+  "ui_font_size": 18.0,
   "buffer_font_size": 24.0,
   "theme": {
     "mode": "light",
     "light": "Catppuccin Latte",
-    "dark": "Dracula",
+    "dark": "Catppuccin Mocha (Blur) [Light]",
   },
   "languages": {
     "TypeScript": {
@@ -77,6 +82,13 @@
     }
   },
   "lsp": {
+    "rust-analyzer": {
+      "binary": {
+        // "path": "/usr/bin/rust-analyzer",
+        "ignore_system_version": false,
+        "allow_binary_download": false
+      }
+    },
     "superhtml": {
       "binary": {
         "ignore_system_version": false,
@@ -158,39 +170,6 @@
         "allow_binary_download": true,
       },
       "enable_lsp_tasks": true,
-    },
-    "deps-lsp": {
-      "binary": {
-        "enable_auto_updates": true,
-        "ignore_system_version": true,
-        "allow_binary_download": true,
-      },
-      "initialization_options": {
-        "inlay_hints": {
-          "enabled": true,
-          "up_to_date_text": "✅",
-          "needs_update_text": "❌ {}",
-        },
-        "diagnostics": {
-          "outdated_severity": "hint",
-          "unknown_severity": "warning",
-        },
-        "cache": {
-          "enabled": true,
-          "refresh_interval_secs": 300,
-          "fetch_timeout_secs": 10,
-          "max_concurrent_fetches": 20,
-        },
-        "loading_indicator": {
-          "enabled": true,
-          "fallback_to_hints": true,
-          "loading_text": "...",
-        },
-        "cold_start": {
-          "enabled": true,
-          "rate_limit_ms": 100,
-        },
-      },
     },
   },
 }

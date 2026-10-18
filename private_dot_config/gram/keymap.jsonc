@@ -28,6 +28,7 @@
       "space l w": "diagnostics::ToggleWarnings",
       "space l g": "lsp::OpenLanguageServerConfig",
       "space f f": "file_finder::Toggle",
+      "space f w": "quick_search::Toggle",
       "space f k": "gram::OpenKeymapFile",
       "space f K": "gram::OpenKeymap",
       "space f s": "gram::OpenSettingsFile",
