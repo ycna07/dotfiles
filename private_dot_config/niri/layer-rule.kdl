@@ -1,4 +1,8 @@
-
+layer-rule{
+    background-effect {
+        xray false
+    }
+}
 layer-rule {
     match namespace="waybar"
     match at-startup=true

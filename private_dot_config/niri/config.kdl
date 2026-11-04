@@ -23,7 +23,7 @@ include "gesture.kdl"
 include "layer-rule.kdl"
 include "window-rule.kdl"
 include "layout.kdl"
-include "unstable.kdl"
+// include "unstable.kdl"
 cursor {
     xcursor-theme "Bibata-Modern-Ice"
     xcursor-size 30
@@ -225,4 +225,3 @@ overview {
 
 
 include "noctalia-setup.kdl"
-// include "./noctalia.kdl"

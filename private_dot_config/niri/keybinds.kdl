@@ -5,7 +5,8 @@ Mod+Shift+Slash { show-hotkey-overlay; }
     Mod+grave  {spawn-sh "kitten quick-access-terminal";}
     Mod+T hotkey-overlay-title="Open a Terminal: Kitty" { spawn "kitty"; }
     Mod+return { spawn "kitty"; }
-    Mod+B {spawn "zen-browser";}
+    // Mod+B {spawn "zen-browser";}
+    Mod+B { spawn-sh "nirius focus-or-spawn --app-id 'zen' zen-browser"; }
     Mod+S {spawn "pwvucontrol";}
     Mod+D repeat=false {toggle-overview;}
     // Mod+middle repeat=false {toggle-overview;}
@@ -30,9 +31,6 @@ Mod+Shift+Slash { show-hotkey-overlay; }
     // Ctrl+Alt+Left allow-when-locked=true {spawn "/home/ycna/.config/niri/scripts/sp.sh" "prev";}
     Ctrl+Alt+Right allow-when-locked=true {spawn-sh "playerctl next";} 
     Ctrl+Alt+Left allow-when-locked=true {spawn-sh "playerctl previous";} 
-
-
-    
 
     // Example brightness key mappings for brightnessctl.
     // You can use regular spawn with multiple arguments too (to avoid going through "sh"),

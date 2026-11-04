@@ -1,10 +1,8 @@
-
 // noctalia v5
 spawn-at-startup "noctalia"
 
 
-    // noctalia v5
-
+// noctalia v5
 binds{
     Mod+semicolon hotkey-overlay-title="Run an Application" { spawn-sh "noctalia msg panel-toggle launcher"; }
 
