@@ -1,0 +1,14 @@
+# User-defined theme templates.
+#
+# Since noctalia 5.x user templates live under [theme.templates.user.<name>]
+# (the old top-level [templates] section is no longer valid and triggers the
+# "configuration update needed" reminder on startup).
+#
+# Example - write a rendered file whenever a palette is applied:
+#
+# [theme.templates.user.myapp]
+# input_path  = "~/.config/noctalia/templates/myapp.css"  # template file with placeholders
+# output_path = "~/.config/myapp/theme.css"               # rendered output
+# post_hook   = "myapp --reload-theme"                    # optional command after writing
+#
+# Built-in and community templates are enabled in Settings -> Templates.

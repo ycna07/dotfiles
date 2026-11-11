@@ -1,0 +1,3 @@
+[idle.behavior.lock]
+timeout = 660
+command = "noctalia:session lock"
