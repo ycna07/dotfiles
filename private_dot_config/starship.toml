@@ -1,0 +1,16 @@
+# 确保顶层 format 里包含 $shell
+format = """
+$shell$username$hostname$directory$git_branch$git_status$cmd_duration
+$line_break$character
+"""
+
+[shell]
+disabled = false
+format = "via [$indicator]($style) "
+style = "bold yellow"
+
+bash_indicator = "bash"
+zsh_indicator = "zsh"
+fish_indicator = "fish"
+powershell_indicator = "pwsh"
+unknown_indicator = "?"
