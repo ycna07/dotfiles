@@ -1,0 +1,55 @@
+#!/bin/sh
+# rimectl - 通过 D-Bus 控制 Fcitx5 Rime 的 ASCII 模式
+
+DBUS_DEST="org.fcitx.Fcitx5"
+DBUS_PATH="/rime"
+DBUS_INTERFACE="org.fcitx.Fcitx.Rime1"
+
+usage() {
+    cat <<EOF
+用法：
+  $0 status              查询当前 ASCII 模式状态（输出 true 或 false）
+  $0 set {true|false}    设置 ASCII 模式为开启（true）或关闭（false）
+EOF
+    exit 1
+}
+
+case "$1" in
+    status)
+        output=$(dbus-send --print-reply --dest="$DBUS_DEST" "$DBUS_PATH" "$DBUS_INTERFACE.IsAsciiMode" 2>/dev/null)
+        if [ $? -ne 0 ]; then
+            echo "错误：查询状态失败（请确认 Fcitx5 正在运行）" >&2
+            exit 1
+        fi
+        value=$(echo "$output" | grep -o 'boolean [a-z]*' | awk '{print $2}')
+        if [ "$value" = "true" ] || [ "$value" = "false" ]; then
+            echo "$value"
+        else
+            echo "错误：无法解析 D-Bus 响应" >&2
+            exit 1
+        fi
+        ;;
+    set)
+        if [ $# -ne 2 ]; then
+            echo "错误：缺少参数，格式为：$0 set {true|false}" >&2
+            usage
+        fi
+        case "$2" in
+            true|false)
+                dbus-send --print-reply --dest="$DBUS_DEST" "$DBUS_PATH" "$DBUS_INTERFACE.SetAsciiMode" "boolean:$2" >/dev/null 2>&1
+                if [ $? -ne 0 ]; then
+                    echo "错误：设置 ASCII 模式失败" >&2
+                    exit 1
+                fi
+                ;;
+            *)
+                echo "错误：参数 '$2' 无效，必须为 true 或 false" >&2
+                usage
+                ;;
+        esac
+        ;;
+    *)
+        echo "错误：未知子命令 '$1'" >&2
+        usage
+        ;;
+esac
