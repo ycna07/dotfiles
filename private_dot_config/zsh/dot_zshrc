@@ -7,48 +7,25 @@ setopt HIST_SAVE_NO_DUPS     # 写入历史文件时也去重
 setopt HIST_EXPIRE_DUPS_FIRST # 当历史满时，优先删除重复项
 setopt HIST_REDUCE_BLANKS    # 忽略只包含空格的命令
 setopt extended_glob #开启拓展匹配
+setopt interactivecomments # 允许交互模式注释
+setopt AUTO_PUSHD # 让 cd 自动把旧目录压入栈
+setopt PUSHD_IGNORE_DUPS # 忽略栈中重复的目录
 
 # ZVM开启系统剪切板
 ZVM_SYSTEM_CLIPBOARD_ENABLED=true
 # 增加carapace补全数量
 export CARAPACE_BRIDGES='zsh,fish,bash,inshellisense' # optional
+# 生成配色
+export LS_COLORS=$(vivid generate ansi)
 
+autoload -Uz compinit && compinit
+zmodload -i zsh/complist
 zstyle ':completion:*' menu select
 
-if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
-  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
-fi
-
-
-ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
-[ ! -d $ZINIT_HOME ] && mkdir -p "$(dirname $ZINIT_HOME)"
-[ ! -d $ZINIT_HOME/.git ] && git clone https://github.com/zdharma-continuum/zinit.git "$ZINIT_HOME"
-source "${ZINIT_HOME}/zinit.zsh"
-
-
-zinit ice depth=1 lucid         
-zinit light romkatv/powerlevel10k
-source $ZDOTDIR/.p10k.zsh
-
-zinit wait lucid light-mode for \
-  OMZ::plugins/dirhistory/dirhistory.plugin.zsh \
-  OMZ::lib/directories.zsh \
-  atload'export LS_COLORS=$(vivid generate ansi)'\
-  OMZP::colored-man-pages/colored-man-pages.plugin.zsh 
-
-
-
-if [[ -n "$NVIM" ]]; then
-else
-zinit ice lucid depth=1
-zinit light jeffreytse/zsh-vi-mode
-fi
-
-zinit ice wait lucid 
-zinit snippet  $ZSH_CUSTOM/functions/fzf-official.zsh 
- 
+source $ZSH_CUSTOM/functions/fzf-official.zsh 
 source $ZSH_CUSTOM/aliases.zsh
 source $ZSH_CUSTOM/keybinds.zsh
 source $ZSH_CUSTOM/functions/eza.zsh
 source $ZSH_CUSTOM/functions/zoxide.zsh
 
+eval "$(starship init zsh)"

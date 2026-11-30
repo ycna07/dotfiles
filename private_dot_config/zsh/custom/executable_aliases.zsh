@@ -29,8 +29,8 @@ alias nsq="resolvectl query"
 alias bw=rbw
 alias cd=z
 
-# 检测是否为 kitty 终端
-if [[ -n "$KITTY_WINDOW_ID" ]] || [[ "$TERM" == xterm-kitty ]]; then
-    # 覆盖 ssh 命令
-    alias ssh='kitten ssh'
-fi
+# # 检测是否为 kitty 终端
+# if [[ -n "$KITTY_WINDOW_ID" ]] || [[ "$TERM" == xterm-kitty ]]; then
+#     # 覆盖 ssh 命令
+#     alias ssh='kitten ssh'
+# fi
